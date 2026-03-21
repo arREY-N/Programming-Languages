@@ -1,18 +1,18 @@
-firstName = "Reynal"
+first_name = "Reynal"
 age = 22
-quizScore = 10
+quiz_score = 10
 
-studentPassed = None
+student_passed = None
 
-quizScore = 5.5
+quiz_score = 5.5
 
-if quizScore > 7:
-    studentPassed = True
+if quiz_score > 7:
+    student_passed = True
 else:    
-    studentPassed = False
+    student_passed = False
 
 
-print("Student Name: " + firstName)
+print("Student Name: " + first_name)
 print("Student Age: " + str(age))
-print("Quiz Score: " + str(quizScore))
-print("Student Passed: " + str(studentPassed))
+print("Quiz Score: " + str(quiz_score))
+print("Student Passed: " + str(student_passed))
